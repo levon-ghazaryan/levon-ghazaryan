@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Levon Ghazaryan 👋
 
-<!--
-**levon-ghazaryan/levon-ghazaryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year **Software Engineering** student at the
+**National Polytechnic University of Armenia (NPUA)**.
 
-Here are some ideas to get you started:
+I'm interested in software development, algorithms,
+data structures and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+
+- C Programming
+- Problem Solving
+- Git & GitHub
+
+## 🎯 Learning Goals
+
+- C++ and Object-Oriented Programming
+- Python
+- Data Structures and Algorithms
+- Databases and SQL
+- Backend Development
+
+## 💻 My GitHub
+
+Here I'll share my programming exercises, university
+projects and personal projects as I develop my skills
+as a software engineer.
